@@ -19,9 +19,9 @@
 	"scripts": {
 		"build": "vite build",
 		"dev": "vite",
-		"lint": "biome check --changed",
+		"lint": "biome check --staged",
 		"lint:all": "biome check",
-		"lint:staged": "biome check --staged",
+		"lint:changed": "biome check --changed",
 		"predev": "biome check",
 		"prepare": "husky",
 		"preview": "vite preview"
