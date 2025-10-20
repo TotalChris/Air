@@ -12,7 +12,7 @@
 		"@vitejs/plugin-react": "^5.0.0",
 		"globals": "^16.3.0",
 		"husky": "^9.1.7",
-		"vite": "^7.1.2"
+		"vite": "^7.1.11"
 	},
 	"name": "air",
 	"private": true,
